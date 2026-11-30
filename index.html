@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7e9e8">
+<title>For Ritaj ✦</title>
+<style>
+:root{--cream:#fffaf5;--pink:#f5dce1;--rose:#c77d91;--ink:#463b48;--lav:#e9e3f5;--gold:#c9a96e}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+button{font:inherit}
+.hero{min-height:100svh;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:32px 18px 48px;overflow:hidden;background:radial-gradient(ellipse at 15% 20%,#fff 0,transparent 30%),linear-gradient(145deg,#fff8f4,#f6e5eb 55%,#ece7f7)}
+.eyebrow{font:11px/1.5 Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#997786}
+h1{font-size:clamp(46px,12vw,86px);font-weight:normal;letter-spacing:-.045em;margin:10px 0 6px}
+.subtitle{font-size:clamp(15px,4vw,19px);line-height:1.7;max-width:460px;color:#776574;margin:0 auto}
+.rule{width:58px;height:1px;background:var(--gold);margin:22px auto}
+.scene{width:min(520px,100%);height:255px;position:relative;margin:8px auto 10px}
+.moon{position:absolute;right:14%;top:8%;width:75px;height:75px;border-radius:50%;background:#fff9e7;box-shadow:0 0 40px #fff7d7}
+.star{position:absolute;color:#c4a6b4;animation:twinkle 2.2s infinite alternate}
+.star.s1{top:12%;left:15%}.star.s2{top:34%;right:8%;animation-delay:.7s}.star.s3{top:62%;left:9%;animation-delay:1s}
+.web{position:absolute;top:0;left:50%;height:65px;width:1px;background:#c7a9b6}
+.hero-pair{position:absolute;inset:30px 0 0;display:flex;align-items:center;justify-content:center;gap:50px}
+.person{width:95px;height:155px;position:relative;animation:bob 2.8s ease-in-out infinite}
+.person.girl{animation-delay:-1.3s;transform-origin:50% 100%}
+.head{width:55px;height:62px;border-radius:48% 48% 42% 42%;position:absolute;top:2px;left:20px;border:2px solid #443947;background:repeating-linear-gradient(45deg,#cf5d75 0 7px,#e58a9a 7px 9px);box-shadow:inset 0 0 0 3px #cf5d75}
+.girl .head{background:repeating-linear-gradient(45deg,#332f51 0 7px,#51476e 7px 9px);box-shadow:inset 0 0 0 3px #3e385d}
+.eye{position:absolute;top:23px;width:15px;height:9px;background:#fff8f1;border:1px solid #453748;transform:skew(-18deg);border-radius:60% 35%}
+.eye.left{left:7px}.eye.right{right:7px}
+.torso{position:absolute;top:60px;left:22px;width:51px;height:58px;border-radius:17px 17px 8px 8px;border:2px solid #443947;background:linear-gradient(90deg,#bd4b66,#e57d91,#bd4b66)}
+.girl .torso{background:linear-gradient(90deg,#383252,#74668c,#383252)}
+.emblem{position:absolute;top:17px;left:17px;color:#fff4ec;font:18px Arial}
+.arm{position:absolute;top:67px;width:16px;height:50px;border:2px solid #443947;border-radius:10px;background:#cf5d75;transform-origin:top}
+.arm.a{left:8px;transform:rotate(22deg)}.arm.b{right:4px;transform:rotate(-24deg)}
+.girl .arm{background:#51476e}
+.leg{position:absolute;top:112px;width:19px;height:42px;border:2px solid #443947;border-radius:5px 5px 10px 10px;background:#45405e}
+.leg.l{left:27px;transform:rotate(5deg)}.leg.r{left:51px;transform:rotate(-5deg)}
+.girl .leg{background:#4b4266}
+.label{position:absolute;bottom:0;width:100%;font:10px Arial,sans-serif;letter-spacing:.17em;text-transform:uppercase;color:#8b7183}
+.tease{position:absolute;top:35%;left:50%;transform:translateX(-50%);font-size:26px;animation:pop 2s infinite;z-index:3}
+.heart{position:absolute;left:50%;top:50%;color:#c77d91;font-size:22px;animation:heart 2s ease-in-out infinite}
+.cta{border:1px solid #d9b9c4;border-radius:999px;background:#fffaf5cc;color:#745767;padding:13px 22px;cursor:pointer;transition:.25s;box-shadow:0 8px 24px #b98b9c16}
+.cta:hover{transform:translateY(-2px);background:white}
+.hint{font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#9b8291;margin-top:28px}
+section{padding:76px 20px}
+.cake-section{text-align:center;background:linear-gradient(#f8e8ec,#fffaf5);min-height:450px}
+.kicker{font:10px Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:#a37b8b}
+h2{font-weight:normal;font-size:clamp(30px,7vw,48px);letter-spacing:-.03em;margin:13px 0}
+.soft{font-size:16px;line-height:1.8;color:#837282;max-width:480px;margin:0 auto}
+.cake-wrap{height:190px;display:flex;align-items:center;justify-content:center;position:relative;margin:12px auto}
+.cake{position:relative;width:150px;height:100px;margin-top:35px}
+.cake-top{position:absolute;top:10px;left:5px;width:140px;height:35px;border-radius:50%;background:#f8cbd3;border:2px solid #c98d9d;z-index:2}
+.cake-body{position:absolute;top:25px;left:5px;width:140px;height:70px;border-radius:0 0 18px 18px;background:repeating-linear-gradient(90deg,#f0b7c4 0 20px,#f7d8dd 20px 40px);border:2px solid #c98d9d}
+.icing{position:absolute;z-index:3;top:29px;left:12px;width:126px;height:18px;border-radius:0 0 50% 50%;background:#fff5ec}
+.candle{position:absolute;top:-24px;left:71px;width:8px;height:37px;background:repeating-linear-gradient(45deg,#fff7ee 0 5px,#c77d91 5px 8px);border-radius:3px;z-index:4}
+.flame{position:absolute;top:-18px;left:-3px;width:14px;height:20px;background:#f7bd68;border-radius:70% 20% 70% 50%;transform:rotate(8deg);box-shadow:0 0 18px #f7bd6880;animation:flicker .5s infinite alternate}
+.cake.blown .flame{display:none}
+.cake.blown .candle:after{content:'♡';position:absolute;top:-25px;left:-5px;color:#c77d91;font-size:18px}
+.confetti{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.confetti span{position:absolute;top:-15px;width:7px;height:12px;background:#d99aaa;animation:fall 2.8s linear forwards;border-radius:3px}
+.letter-section{background:#fffaf5}
+.letter-card{max-width:690px;margin:0 auto;padding:clamp(24px,6vw,54px);border:1px solid #ead9df;background:linear-gradient(145deg,#fffdf9,#fff6f7);box-shadow:0 20px 60px #9877890e;border-radius:4px;position:relative}
+.letter-card:before{content:'✦';position:absolute;right:22px;top:18px;color:#c9a96e}
+.letter-title{font-size:clamp(28px,7vw,40px);margin:0 0 24px;font-weight:normal}
+.letter-card p{font-size:17px;line-height:1.95;color:#665866;margin:0 0 18px}
+.signature{font-style:italic;color:#a36d83!important;margin-top:30px!important}
+.quote-section{text-align:center;background:linear-gradient(150deg,#eee8f7,#f8e8ec);padding:90px 22px 80px}
+.quote-mark{font-size:50px;color:#c5a0b1;line-height:.7}
+.quote{max-width:680px;margin:18px auto 24px;font-size:clamp(25px,6vw,39px);line-height:1.5;font-style:italic;color:#59495d}
+.quote-note{font:10px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#9b8194}
+footer{text-align:center;padding:25px 15px 34px;background:#eee8f7;color:#9b8194;font:10px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-9px) rotate(2deg)}}
+@keyframes twinkle{from{opacity:.3;transform:scale(.8)}to{opacity:1;transform:scale(1.2)}}
+@keyframes pop{0%,100%{transform:translateX(-50%) scale(.9) rotate(-8deg)}50%{transform:translateX(-50%) scale(1.12) rotate(8deg)}}
+@keyframes heart{0%,100%{transform:translate(-50%,-50%) scale(.8);opacity:.6}50%{transform:translate(-50%,-65%) scale(1.25);opacity:1}}
+@keyframes flicker{from{transform:rotate(-5deg) scale(.9)}to{transform:rotate(7deg) scale(1.08)}}
+@keyframes fall{to{transform:translateY(260px) rotate(600deg);opacity:0}}
+@media(min-width:700px){.hero{padding-top:40px}.scene{height:275px}.hero-pair{gap:70px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <span class="eyebrow">a little universe, made for you</span>
+  <h1>Happy Birthday,<br><span style="color:#b87991;font-style:italic">Ritaj.</span></h1>
+  <p class="subtitle">For the girl who deserves a little extra magic today ✦<br>December 4 · a day worth celebrating</p>
+  <div class="rule"></div>
+  <div class="scene" aria-label="Two playful little spider heroes">
+    <div class="moon"></div><span class="star s1">✦</span><span class="star s2">✧</span><span class="star s3">✦</span>
+    <div class="web"></div>
+    <div class="hero-pair">
+      <div class="person boy"><div class="head"><i class="eye left"></i><i class="eye right"></i></div><div class="torso"><span class="emblem">✦</span></div><div class="arm a"></div><div class="arm b"></div><div class="leg l"></div><div class="leg r"></div><span class="label">spiderman</span></div>
+      <div class="tease">♡</div>
+      <div class="person girl"><div class="head"><i class="eye left"></i><i class="eye right"></i></div><div class="torso"><span class="emblem">♡</span></div><div class="arm a"></div><div class="arm b"></div><div class="leg l"></div><div class="leg r"></div><span class="label">spiderwomen</span></div>
+    </div>
+    <span class="heart">♥</span>
+  </div>
+  <p class="subtitle" style="font-size:14px">One tiny universe. Two silly heroes. And a birthday girl. 🕸</p>
+  <div style="margin-top:23px"><button class="cta" onclick="document.getElementById('cake-time').scrollIntoView({behavior:'smooth'})">There's a little surprise ↓</button></div>
+  <div class="hint">scroll gently · there's more</div>
+</header>
+<section class="cake-section" id="cake-time">
+  <div class="kicker">your birthday wish</div>
+  <h2>Make a wish, birthday girl ✨</h2>
+  <p class="soft">Our two tiny spider-heroes have one very important mission…<br>help you blow out your candle.</p>
+  <div class="cake-wrap">
+    <div class="cake" id="cake"><div class="candle"><div class="flame"></div></div><div class="cake-top"></div><div class="icing"></div><div class="cake-body"></div></div>
+    <div class="confetti" id="confetti"></div>
+  </div>
+  <button class="cta" id="blow">Tap to blow the candle out 🕯</button>
+  <p class="soft" id="wish-message" style="font-size:14px;margin-top:18px">Take a breath, close your eyes, and wish for something beautiful.</p>
+</section>
+<section class="letter-section">
+  <div class="letter-card">
+    <div class="kicker" style="margin-bottom:14px">a letter, from my heart</div>
+    <h2 class="letter-title">Dear Ritaj,</h2>
+    <p>Happy birthday. 🤍</p>
+    <p>I don't know if a few words can ever hold everything a heart wants to say, but today I wanted to try. Not to make this day about me, not to ask anything from you—just to remind you that your existence is something worth celebrating.</p>
+    <p>I hope this new year of your life is gentle with you. I hope you find reasons to laugh when you least expect them, people who understand the silences you can't explain, and little moments that make an ordinary day feel beautiful. I hope you become proud of the person you're growing into, and that life gives you more peace than you ever have to ask for.</p>
+    <p>And if I could wish one thing for you, it would be this: please never forget that you deserve happiness that feels safe, love that feels kind, and a life in which you don't have to make yourself smaller to be understood. Even on the days when you don't feel your brightest, I hope you remember that there is still so much light in you.</p>
+    <p>Maybe I won't always know the right words, and maybe life won't unfold the way we once imagined. But the good I wish for you is sincere. I want to see you smiling—not because you owe anyone that smile, and not because of me, but simply because you deserve days that make your heart feel lighter.</p>
+    <p>So today, eat something delicious, laugh a little louder, take too many pictures, make a wish that's only yours, and let yourself be celebrated. The world is lucky to have another year of you in it.</p>
+    <p>Happy birthday, Ritaj. May this chapter bring you soft mornings, brave dreams, unexpected joy, and a thousand tiny reasons to keep believing in beautiful things. 🌷</p>
+    <p class="signature">With all the warmth I could fit into a little page,<br><strong>Your love, Arhan.</strong></p>
+  </div>
+</section>
+<section class="quote-section">
+  <div class="quote-mark">“</div>
+  <p class="quote">“Even if your heart chooses another sky, in every universe my wish will remain the same: may your stars shine, may your soul find peace, and may happiness always find its way to you.”</p>
+  <div class="rule"></div>
+  <p class="quote-note">some loves ask for nothing but your light</p>
+</section>
+<footer>made softly, with care · for ritaj ✦</footer>
+<script>
+const btn=document.getElementById('blow'), cake=document.getElementById('cake'), confetti=document.getElementById('confetti'), msg=document.getElementById('wish-message');
+btn.addEventListener('click',()=>{
+  if(cake.classList.contains('blown')){cake.classList.remove('blown');confetti.innerHTML='';btn.textContent='Tap to blow the candle out 🕯';msg.textContent='Take a breath, close your eyes, and wish for something beautiful.';return}
+  cake.classList.add('blown');btn.textContent='Make another wish? ♡';msg.textContent='Wish made. May life surprise you with something lovely. ✨';
+  const colors=['#d99aaa','#d9c7ee','#e9c98e','#f2b8c4','#c6b8de'];
+  for(let i=0;i<36;i++){const s=document.createElement('span');s.style.left=(Math.random()*100)+'%';s.style.animationDelay=(Math.random()*.8)+'s';s.style.background=colors[i%colors.length];s.style.transform='rotate('+(Math.random()*180)+'deg)';confetti.appendChild(s)}
+});
+</script>
+</body>
+</html>
